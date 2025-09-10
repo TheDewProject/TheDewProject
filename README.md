@@ -1,6 +1,5 @@
 ## Hi there 👋
 - 🌱 I’m currently learning Data Stuctures and Algorithms.
-- 
 <!--
 **TheDewProject/TheDewProject** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
